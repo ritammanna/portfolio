@@ -4,6 +4,9 @@
    ========================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Pre-warm Render demo backend silently so Live Demo opens without cold-start delay
+  fetch('https://threed-ai-pdf-chatbot.onrender.com/health', { mode: 'no-cors' }).catch(() => {});
+
   // 1. Refined Smooth Professional Cursor Tracker
   const mouseGlow = document.getElementById('mouseGlow');
   const cursorDot = document.getElementById('cursorDot');
